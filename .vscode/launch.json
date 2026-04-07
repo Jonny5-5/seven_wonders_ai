@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:seven_wonders_ai}",
+            "name": "Debug seven_wonders_ai",
+            "target": "seven_wonders_ai",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug seven_wonders_ai"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:seven_wonders_ai}",
+            "name": "Release seven_wonders_ai",
+            "target": "seven_wonders_ai",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release seven_wonders_ai"
+        }
+    ]
+}
